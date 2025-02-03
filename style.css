@@ -1,0 +1,233 @@
+*{
+    /* O ZERO colocado em margin e padding serve para não alterar a página
+     independente do navegador que esteja usando*/
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 400px;
+    font-style: normal;
+}
+
+   /*INÍCIO DO MENU*/
+.barra-navbar{
+    height: 100px;
+    width: 100%;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+    display: inline-block;
+    position:fixed;
+}
+
+.barra-navbar h3{
+    font-size: 30px;
+}
+
+.top-paginas{
+    color:#ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 90px;
+    padding-right: 40px;
+    padding-top: 40px;
+}
+
+.top-paginas li{
+    color:#ffffff;
+    list-style: none;
+    /*inline-block -> lista alinhada*/
+    display: inline-block;
+    font-size: 20px;
+    margin-right: 40px;
+    cursor: pointer;
+}
+
+.top-paginas a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.barra-pesquisa{
+    border-radius: 10px;
+}
+   /*FIM DO MENU*/
+   /*INÍCIO DA APRESENTAÇÃO*/
+.nome-blog{
+    width: 100%;
+    height: 640px;
+    background-size: cover;
+    background-position: center;
+    background-color:white;
+}
+
+.nome-blog h1{
+    padding-left: 400px;
+    padding-top: 300px;
+    font-size: 70px;
+    color: black;
+}
+   /*FIM DA APRESENTAÇÃO*/
+   /*INÍCIO DA SESSÃO ÚLTIMAS HISTÓRIAS*/
+.ultimas-historias{
+    width: 100%;
+    height: 610px;
+    background-color: #191919;
+    background-position: center;
+    background-size: cover;
+    display: inline-block;
+}
+
+.ultimas-historias h2{
+    color: #ffffff;
+    font-size: 50px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.ultimas-historias p{
+    color: #ffffff;
+    text-align: center;
+}
+
+.cards{
+    display: flex;
+    justify-content:space-evenly;
+    margin-top: 30px;
+}
+
+.card{
+    background-color: #000000;
+    height: 450px;
+    width: 350px;
+    border-radius: 20px;
+    padding: 20px 35px;
+    text-align: center;
+}
+
+.card img{
+    margin-top: 10px;
+    width: 290px;
+    height: 200px;
+}
+
+.card h4{
+    margin-top: 20px;
+    color: #ffffff;
+}
+
+.card p{
+    color: gray;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-style: italic;
+
+}
+
+.cards a{
+    text-decoration: none;
+}
+
+   /*FIM DA SESSÃO ÚLTIMAS HISTÓRIAS*/
+   /*INÍCIO DA SESSÃO LINHA DO TEMPO*/
+.sobre{
+    width: 100%;
+    height: 400px;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    padding: 100px 15%;
+}
+
+h2{
+    color: black;
+    font-size: 50px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.sobre img{
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    border: 7px solid gray;
+    margin-right: 50px;
+}
+
+.sobre p{
+    color: black;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 60px;
+    text-align: right;
+}
+
+.sobre1{
+    width: 100%;
+    height: 310px;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    padding: 100px 15%;
+    padding-top: 10px;
+}
+
+.sobre1 img{
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    border: 7px solid gray;
+    margin-left: 50px;
+}
+
+.sobre1 p{
+    color: black;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 60px;
+    text-align: left;
+}
+
+   /*FIM DA SESSÃO LINHA DO TEMPO*/
+   /*INÍCIO DO RODAPÉ*/
+footer{
+    background-color: #000000;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+footer h4{
+    color: #ffffff;
+    font-size: 30px;
+}
+
+footer p{
+    color:#ffffff;
+    font-size: 16px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+.social{
+    display: flex;
+    gap: 20px;
+}
+.social img{
+    height: 42px;
+    border-radius: 15px;
+}
+.social a{
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+}
+  /*FIM DO RODAPÉ*/
