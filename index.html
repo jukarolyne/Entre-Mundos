@@ -1,86 +1,113 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contos sobrenaturais, fantasias e fábulas para atravessar a noite.">
+    <title>Entre Mundos | Histórias para depois do anoitecer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css">
-    <title>Hello</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    
-    <div class="barra-navbar">
-        <nav class="top-paginas">
-            <h3> New Project</h3>
-            <ul>
-                <li><a href="#home">HOME</a></li>
-                <li><a href="#sobre-nos">SOBRE NÓS</a></li>
-                <li><a href="NewProjectOficial/pagnpo.html">PRINCIPAIS HISTÓRIAS</a></li>
-                <li><a href="#contato">CONTATO</a></li>
-            </ul>
-            <input placeholder="Pesquise algo" type="text" id="barra-pesquisa"/>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg container" aria-label="Navegação principal">
+            <a class="navbar-brand brand" href="#inicio"><span class="brand-mark" aria-hidden="true">☠</span> Entre Mundos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+                    <li class="nav-item"><a class="nav-link" href="#historias">Histórias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipe.html">Quem somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+                <a class="nav-submit ms-lg-4" href="mailto:contato@entremundos.com?subject=Quero%20publicar%20uma%20hist%C3%B3ria">Enviar uma história <span aria-hidden="true">↗</span></a>
+            </div>
         </nav>
-    </div>
+    </header>
 
-    <div class="nome-blog" id="home">
-        <h1><strong>NEW PROJECT</strong></h1>
-    </div>
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-image" role="img" aria-label="Casa antiga envolta pela névoa"></div>
+            <div class="hero-shade"></div>
+            <div class="container hero-content">
+                <p class="eyebrow">Um lugar para o extraordinário</p>
+                <h1>Histórias que<br><em>moram na sombra.</em></h1>
+                <p class="hero-copy">Contos sobrenaturais, mundos impossíveis e fábulas que ficam com você depois da última página.</p>
+                <a class="button-light" href="#historias">Explore as histórias <span aria-hidden="true">↓</span></a>
+                <div class="hero-note"><span class="note-line"></span> FICÇÃO PARA LER SEM PRESSA</div>
+            </div>
+            <span class="hero-index" aria-hidden="true">01 / 03</span>
+        </section>
 
-    <div class="ultimas-historias">
-        <h2>ÚLTIMAS HISTÓRIAS</h2>
-        <p>
-            Confira as últimas histórias postadas em nosso blog. Aproveite!
-        </p>
-        <div class="cards">
-            <a href="NewProjectOficial/pagnpo.html"><div class="card" id="hist1">
-                <img src="C:/Users/joaojulia/Desktop/NewProject/img/casafundo.png">
-                <h4>CONFIRA A ÚLTIMA HISTÓRIA!</h4>
-                <p>olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui!</p>
-            </div></a>
+        <section class="story-section" id="historias">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow eyebrow-dark">A biblioteca</p>
+                        <h2>Escolha uma porta.</h2>
+                    </div>
+                    <p class="section-intro">Novas histórias aparecem por aqui. Algumas são sombrias; outras, apenas estranhas o bastante.</p>
+                </div>
+                <div class="story-tools">
+                    <label class="search-box" for="story-search">
+                        <span aria-hidden="true">⌕</span>
+                        <input id="story-search" type="search" placeholder="Buscar histórias" autocomplete="off">
+                    </label>
+                    <label class="filter-label" for="genre-filter">Explorar por gênero</label>
+                    <select class="form-select genre-select" id="genre-filter" aria-label="Filtrar por gênero">
+                        <option value="all">Todos os gêneros</option>
+                        <option value="Sobrenatural">Sobrenatural</option>
+                        <option value="Fantasia">Fantasia</option>
+                        <option value="Fábula">Fábula</option>
+                    </select>
+                </div>
+                <p class="results-status" id="results-status" aria-live="polite">Carregando histórias...</p>
+                <div class="row g-4 story-grid" id="story-grid"></div>
+                <div class="empty-state d-none" id="empty-state">Nenhuma história encontrada. Tente outro título ou gênero.</div>
+            </div>
+        </section>
 
-            <a href="NewProjectOficial/pagnpo.html"><div class="card" id="hist2">
-                <img src="C:/Users/joaojulia/Desktop/NewProject/img/casafundo.png">
-                <h4>Título 2</h4>
-                <p>olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui</p>
-            </div></a>
+        <section class="about-section" id="sobre">
+            <div class="container about-layout">
+                <div class="about-image" role="img" aria-label="Floresta misteriosa ao entardecer"></div>
+                <div class="about-copy">
+                    <p class="eyebrow">Por trás das páginas</p>
+                    <h2>O impossível também merece um lugar.</h2>
+                    <p>Entre Mundos é um projeto independente para reunir narrativas fantásticas e dar espaço a quem gosta de imaginar o que existe além do conhecido.</p>
+                    <p>Este espaço está começando. Em breve, queremos abrir as portas para histórias enviadas por leitores.</p>
+                    <a class="text-link team-link" href="equipe.html">Conheça quem cria o projeto <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="mailto:contato@entremundos.com?subject=Quero%20publicar%20uma%20hist%C3%B3ria">Conte a sua história <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-            <a href="NewProjectOficial/pagnpo.html"><div class="card" id="hist3">
-            <img src="C:/Users/joaojulia/Desktop/NewProject/img/casafundo.png">
-               <h4>Título 3</h4>
-               <p>olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui! olá pessoas. hoje nos vamos ficar por aqui</p>
-            </div></a>
+    <footer class="site-footer" id="contato">
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">☠</span> Entre Mundos</a>
+            <p>Feito para quem ainda acredita no que não se explica.</p>
+            <span class="copyright">© <span id="current-year"></span> Entre Mundos</span>
         </div>
-    </div>
-
-    <h2>SOBRE NÓS</h2>
-    <div class="sobre" id="sobre-nos">
-        <img src="./img/fundo.jpg">
-            <p> NewProject NewProject NewProject NewProject NewProject NewProject 
-                NewProject NewProject NewProject NewProject NewProject NewProject 
-                NewProject NewProject NewProject NewProject NewProject NewProject   
-                NewProject NewProject NewProject NewProject NewProject NewProject</p>
-    </div>
-
-    <div class="sobre1" id="sobre-nos">
-        <p> NewProject NewProject NewProject NewProject NewProject NewProject 
-            NewProject NewProject NewProject NewProject NewProject NewProject 
-            NewProject NewProject NewProject NewProject NewProject NewProject   
-            NewProject NewProject NewProject NewProject NewProject NewProject </p>
-    <img src="./img/fundo.jpg">
-    </div>
-
-    <footer>
-        <p>Siga-nos nas redes sociais!</p>
-        <div class="social" id="contato">
-            <a href=""><img src="img/logoinsta1.png"></a>
-            <a href=""><img src="img/logoface.png"></a>
-        </div>
-        <br><br>
-        <p> © Todos os Direitos Reservados</p>
     </footer>
 
+    <div class="modal fade" id="story-modal" tabindex="-1" aria-labelledby="story-modal-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <article class="modal-content story-modal-content">
+                <div class="modal-header">
+                    <div><p class="eyebrow eyebrow-dark mb-2" id="modal-genre"></p><h2 class="modal-title" id="story-modal-title"></h2></div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body"><p class="modal-meta" id="modal-meta"></p><div class="story-full-text" id="modal-story-text"></div></div>
+            </article>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
 </body>
 </html>
