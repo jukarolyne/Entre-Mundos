@@ -27,7 +27,7 @@ a { color: inherit; }
 .navbar-toggler-icon { filter: invert(1); }
 .hero { position: relative; display: flex; min-height: 660px; min-height: min(760px, 100svh); align-items: center; overflow: hidden; color: #fff; background: #252525; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
-.hero-image { background: url("../../img/casafundo.png") center 48% / cover no-repeat; filter: grayscale(1); transform: scale(1.02); }
+.hero-image { background: url("../../img/casafundo.webp") center 48% / cover no-repeat; filter: grayscale(1); transform: scale(1.02); }
 .hero-shade { background: linear-gradient(90deg, rgb(0 0 0 / 88%) 0%, rgb(0 0 0 / 66%) 43%, rgb(0 0 0 / 12%) 100%), linear-gradient(0deg, rgb(0 0 0 / 22%), transparent 50%); }
 .hero-content { position: relative; z-index: 1; padding-top: 85px; }
 .eyebrow { margin: 0 0 1.1rem; color: #c6c6c6; font-size: .7rem; font-weight: 700; letter-spacing: 0; text-transform: uppercase; }
@@ -65,7 +65,7 @@ a { color: inherit; }
 .empty-state { padding: 2.5rem 0; color: var(--muted); text-align: center; }
 .about-section { padding: 85px 0; color: #fff; background: var(--night); }
 .about-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 7vw, 6.5rem); }
-.about-image { min-height: 390px; background: url("../../img/fundo.jpg") center / cover no-repeat; filter: grayscale(1); }
+.about-image { min-height: 390px; background: url("../../img/fundo.webp") center / cover no-repeat; filter: grayscale(1); }
 .about-copy h2 { max-width: 510px; font-size: 3.5rem; }
 .about-copy > p:not(.eyebrow) { max-width: 490px; color: rgb(255 255 255 / 72%); font-size: .92rem; line-height: 1.75; }
 .about-copy h2 + p { margin-top: 1.5rem; }
@@ -85,7 +85,7 @@ a { color: inherit; }
 .team-page { background: var(--paper); }
 .team-page .site-header { background: var(--night); }
 .team-hero { position: relative; min-height: 440px; display: flex; align-items: end; overflow: hidden; color: #fff; background: #242424; }
-.team-hero::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 88%), rgb(0 0 0 / 35%)), url("../../img/fundo2.jpg") center 48% / cover; filter: grayscale(1); content: ""; }
+.team-hero::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 88%), rgb(0 0 0 / 35%)), url("../../img/fundo2.webp") center 48% / cover; filter: grayscale(1); content: ""; }
 .team-hero-content { position: relative; z-index: 1; padding-top: 140px; padding-bottom: 64px; }
 .team-hero h1 { margin: 0; font-family: var(--serif); font-size: 4.5rem; font-weight: 500; line-height: 1.02; }
 .team-hero h1 em { color: #d2d2d2; font-weight: 500; }
@@ -98,8 +98,8 @@ a { color: inherit; }
 .profile-art { position: relative; display: flex; height: 235px; align-items: flex-end; overflow: hidden; padding: 1.2rem 1.5rem; color: #fff; background: #454545; filter: grayscale(1); }
 .profile-art::before { position: absolute; inset: 0; display: block; background: linear-gradient(135deg, rgb(0 0 0 / 14%), rgb(0 0 0 / 65%)); content: ""; }
 .profile-art span { position: relative; z-index: 1; font-family: var(--serif); font-size: 3.5rem; }
-.profile-art-one { background: url("../../img/casavovo.png") center 42% / cover, #454545; }
-.profile-art-two { background: url("../../img/fundo.jpg") center 48% / cover, #595959; }
+.profile-art-one { background: url("../../img/casavovo.webp") center 42% / cover, #454545; }
+.profile-art-two { background: url("../../img/fundo.webp") center 48% / cover, #595959; }
 .profile-info { padding: 1.5rem 1.6rem 1.75rem; }
 .profile-role { margin: 0 0 .65rem; color: var(--moss); font-size: .72rem; font-weight: 700; }
 .profile-info h3 { margin: 0 0 .8rem; font-family: var(--serif); font-size: 1.75rem; font-weight: 500; }
