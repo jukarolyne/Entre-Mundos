@@ -64,7 +64,7 @@ Prefira imagens WebP redimensionadas para o uso na página. Ao trocar ou adicion
 3. Em **Build and deployment**, selecione **Deploy from a branch**, branch `main` e pasta `/(root)`.
 4. Acompanhe o deploy em **Actions → Pages build and deployment**.
 
-O site do repositório deve ficar disponível em `https://jukarolyne.github.io/NewProject/`, depois que o primeiro deploy terminar.
+O site do repositório deve ficar disponível em `https://jukarolyne.github.io/Entre-Mundos/`, depois que o primeiro deploy terminar.
 
 ## Limitações
 
