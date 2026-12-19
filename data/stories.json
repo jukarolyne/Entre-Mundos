@@ -1,5 +1,6 @@
 [
   {
+    "id": 1,
     "title": "A casa que acendia sozinha",
     "genre": "Sobrenatural",
     "author": "Marina Valença",
@@ -10,6 +11,7 @@
     "fullText": "Na rua do Cedro, ninguém olhava para a casa depois que o sol se punha. Ainda assim, às nove em ponto, uma luz amarela aparecia na janela do segundo andar.\n\nLia percebeu o hábito numa terça-feira chuvosa. Voltava da biblioteca quando viu o clarão e, logo depois, uma silhueta atravessando o quarto.\n\nNa manhã seguinte, perguntou ao dono da mercearia quem morava ali. Ele deixou de contar o troco.\n\n\"Ninguém\", respondeu. \"Faz muito tempo.\"\n\nNaquela noite, Lia esperou do outro lado da rua. Às nove, a janela acendeu. Desta vez, porém, a silhueta estava parada, olhando diretamente para ela.\n\nA luz piscou uma vez. Lia sentiu o celular vibrar no bolso. Uma mensagem de um número desconhecido dizia: \"Você pode entrar? Está escuro aqui.\""
   },
   {
+    "id": 2,
     "title": "O mapa das coisas perdidas",
     "genre": "Fantasia",
     "author": "Caio Nascimento",
@@ -20,6 +22,7 @@
     "fullText": "O mapa apareceu dentro de uma gaveta que Tomás jurava estar vazia. Era feito de papel azul, dobrado em quatro partes, e cheirava a chuva.\n\nNão havia nomes de cidades. No lugar deles, pequenas legendas: o botão de madrepérola da avó, a coragem de um marinheiro, o último verão de alguém chamado Elisa.\n\nTomás encontrou seu próprio nome no canto inferior. Uma linha fina saía dele e terminava numa estrela desenhada a lápis.\n\nSeguiu o mapa até o jardim atrás da estação. Sob o banco de madeira, encontrou uma fotografia antiga: sua mãe, criança, sorrindo ao lado de uma menina que ele nunca conhecera.\n\nNo verso, duas palavras: \"Para Tomás.\" E, pela primeira vez, o mapa ganhou um novo lugar."
   },
   {
+    "id": 3,
     "title": "A raposa e a lua emprestada",
     "genre": "Fábula",
     "author": "Helena Duarte",
