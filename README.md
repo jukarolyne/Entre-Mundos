@@ -21,6 +21,16 @@ python -m http.server 8000
 
 Acesse `http://localhost:8000` no navegador. Para encerrar o servidor, pressione `Ctrl+C` no terminal.
 
+Para iniciar a API, também na raiz do repositório, inicialize o banco uma vez e inicie o servidor:
+
+```powershell
+python -m backend.app.database.init_db
+uvicorn backend.app.main:app --reload
+```
+
+A inicialização cria `database/entre-mundos.db`. A API ficará disponível em `http://localhost:8000`. Esse modo requer FastAPI e Uvicorn instalados no ambiente Python.
+Não execute arquivos internos, como `stories_repository.py`, diretamente; eles devem ser carregados pelo pacote da API.
+
 ## Estrutura
 
 ```text
