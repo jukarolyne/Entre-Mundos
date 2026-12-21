@@ -1,9 +1,9 @@
 # http://127.0.0.1:8000/docs/
 # http://127.0.0.1:8000/redoc/
-# uvicorn app.main:app --reload
+# uvicorn backend.app.main:app --reload
 
 from fastapi import FastAPI
-from app.routers import stories, genres, about
+from .routers import stories, genres, about
 
 # representa o backend -> onde fica as rotas e configs da api
 app = FastAPI(

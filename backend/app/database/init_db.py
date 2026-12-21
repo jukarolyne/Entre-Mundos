@@ -1,4 +1,4 @@
-from backend.app.database.connection import get_connection
+from .connection import get_connection
 
 def create_tables():
     connection = get_connection()
@@ -11,11 +11,11 @@ def create_tables():
                 title TEXT NOT NULL,
                 genre TEXT NOT NULL,
                 author TEXT NOT NULL,
-                readtime TEXT,
-                image TEXT,
-                imageAlt TEXT,
-                excerpt TEXT,
-                fulltext TEXT
+                readtime TEXT NOT NULL,
+                image TEXT NOT NULL,
+                imageAlt TEXT NOT NULL,
+                excerpt TEXT NOT NULL,
+                fulltext TEXT NOT NULL
             );"""
         )
         connection.commit()

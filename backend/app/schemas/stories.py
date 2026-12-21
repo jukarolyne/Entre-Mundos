@@ -5,21 +5,21 @@ class StoryResponse(BaseModel): #usado para estruturar dados retornados pela api
     title: str 
     genre: str
     author: str
-    readTime: str | int
+    readtime: str | int
     image: str
     imageAlt: str
     excerpt: str
-    fullText: str
+    fulltext: str
 
 class StoryCreate(BaseModel):
     title: str = Field(min_length=3, max_length=100)
     genre: str = Field(min_length=3, max_length=100)
     author: str = Field(min_length=3, max_length=100)
-    readTime: str | int
+    readtime: str | int
     image: str
     imageAlt: str
     excerpt: str
-    fullText: str
+    fulltext: str
 
     @field_validator("title", "genre", "author")
     @classmethod
@@ -33,9 +33,9 @@ class StoryUpdate(BaseModel):
     title: str | None = Field(default=None, min_length=3, max_length=100)
     genre: str | None = Field(default=None, min_length=3, max_length=100)
     author: str | None = Field(default=None, min_length=3, max_length=100)
-    readTime: str | int | None = None
+    readtime: str | int | None = None
     image: str | None = None
     imageAlt: str | None = None
     excerpt: str | None = None
-    fullText: str | None = None
+    fulltext: str | None = None
 
